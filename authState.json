@@ -1,0 +1,197 @@
+{
+  "cookies": [
+    {
+      "name": "NEXT_LOCALE",
+      "value": "en",
+      "domain": "dev.hellobhoomi.com",
+      "path": "/",
+      "expires": 1796136931.779642,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "CLID",
+      "value": "83d5de20c87a4528aecfa00f92ee8bcc.20251201.20261201",
+      "domain": "www.clarity.ms",
+      "path": "/",
+      "expires": 1796136927.594232,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_clck",
+      "value": "1e1tky%5E2%5Eg1h%5E0%5E2161",
+      "domain": ".hellobhoomi.com",
+      "path": "/",
+      "expires": 1796136927,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "YSC",
+      "value": "imrxoePn6hg",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://hellobhoomi.com",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "__Secure-ROLLOUT_TOKEN",
+      "value": "CL_dkoWeqs6hcxC7rPLb0pyRAxi7rPLb0pyRAw%3D%3D",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1780152928.111727,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://hellobhoomi.com",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "VISITOR_INFO1_LIVE",
+      "value": "QPc5mZue6hs",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1780152928.111879,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://hellobhoomi.com",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "VISITOR_PRIVACY_METADATA",
+      "value": "CgJJThIEGgAgMw%3D%3D",
+      "domain": ".youtube.com",
+      "path": "/",
+      "expires": 1780152928.112105,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://hellobhoomi.com",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.1927223214.1764600928",
+      "domain": ".hellobhoomi.com",
+      "path": "/",
+      "expires": 1799160928.139435,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "MUID",
+      "value": "0915D4DA9E76645B1C99C26F9F0965D7",
+      "domain": ".bing.com",
+      "path": "/",
+      "expires": 1798296929.269124,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MR",
+      "value": "0",
+      "domain": ".c.bing.com",
+      "path": "/",
+      "expires": 1765205729.269263,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SRM_B",
+      "value": "0915D4DA9E76645B1C99C26F9F0965D7",
+      "domain": ".c.bing.com",
+      "path": "/",
+      "expires": 1798296929.269324,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SM",
+      "value": "C",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MUID",
+      "value": "0915D4DA9E76645B1C99C26F9F0965D7",
+      "domain": ".clarity.ms",
+      "path": "/",
+      "expires": 1798296928.383138,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MR",
+      "value": "0",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": 1765205728.383243,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ANONCHK",
+      "value": "0",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": 1764601528.383298,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_clsk",
+      "value": "394a23%5E1764600932828%5E4%5E1%5El.clarity.ms%2Fcollect",
+      "domain": ".hellobhoomi.com",
+      "path": "/",
+      "expires": 1764687332,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_013PT55WQ3",
+      "value": "GS2.1.s1764600928$o1$g1$t1764600933$j55$l0$h0",
+      "domain": ".hellobhoomi.com",
+      "path": "/",
+      "expires": 1799160933.104047,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://dev.hellobhoomi.com",
+      "localStorage": [
+        {
+          "name": "postLoginRedirect",
+          "value": "/"
+        },
+        {
+          "name": "selectedLanguage",
+          "value": "en"
+        }
+      ]
+    }
+  ]
+}

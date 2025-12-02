@@ -1,0 +1,41 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - alert [ref=e2]: Sign in to HelloBhoomi | Buy Sell Rent Properties
+  - generic [ref=e6]:
+    - link "Hello Bhoomi Logo" [ref=e8] [cursor=pointer]:
+      - /url: /
+      - img "Hello Bhoomi Logo" [ref=e9]
+    - generic [ref=e11]:
+      - link "தமிழ்" [ref=e13] [cursor=pointer]:
+        - /url: /ta/login
+      - img [ref=e15]
+      - heading "Login" [level=2] [ref=e17]
+      - generic [ref=e18]:
+        - generic [ref=e19]:
+          - generic [ref=e20]: Mobile Number
+          - generic [ref=e21]:
+            - combobox [ref=e22]:
+              - option "+91" [selected]
+              - option "+1"
+              - option "+44"
+              - option "+61"
+            - textbox "Enter mobile number" [ref=e23]
+        - generic [ref=e24]:
+          - checkbox "I agree to the Terms and Conditions & Privacy Policy" [checked] [disabled] [ref=e25]
+          - generic [ref=e26]:
+            - text: I agree to the
+            - link "Terms and Conditions" [ref=e27] [cursor=pointer]:
+              - /url: /terms-and-conditions
+            - text: "&"
+            - link "Privacy Policy" [ref=e28] [cursor=pointer]:
+              - /url: /privacy-policy
+        - button "Proceed to Loginarrow" [ref=e30] [cursor=pointer]:
+          - text: Proceed to Login
+          - img "arrow" [ref=e31]
+        - paragraph [ref=e32]:
+          - text: Haven't Joined Yet?
+          - link "Register now!" [ref=e33] [cursor=pointer]:
+            - /url: /en/register
+```

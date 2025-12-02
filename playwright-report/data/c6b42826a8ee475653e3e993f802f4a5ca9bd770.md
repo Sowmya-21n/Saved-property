@@ -1,0 +1,115 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - alert [ref=e2]
+  - generic:
+    - region "Notifications Alt+T"
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - link "Hello Bhoomi" [ref=e6] [cursor=pointer]:
+          - /url: /en
+          - img "Hello Bhoomi" [ref=e7]
+        - generic [ref=e9]:
+          - generic "Buy or rental search" [ref=e10]:
+            - button "Buy" [ref=e11] [cursor=pointer]
+          - generic [ref=e13]:
+            - img [ref=e15]
+            - textbox "Enter the name of the city or town or village" [ref=e17]:
+              - /placeholder: Search by location (Coimbatore,Cuddalore,Ariyalur)
+          - generic [ref=e18]:
+            - button "Wanted" [ref=e19] [cursor=pointer]
+            - button "Post Property" [ref=e20] [cursor=pointer]
+            - button "English" [ref=e22] [cursor=pointer]
+          - generic [ref=e23]:
+            - button "Login" [ref=e24] [cursor=pointer]
+            - button "Signup For Free!" [ref=e25] [cursor=pointer]
+  - contentinfo [ref=e26]:
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - heading "Features" [level=6] [ref=e30]
+        - list [ref=e31]:
+          - listitem [ref=e32]:
+            - img "Arrow Icon" [ref=e33]
+            - link "Buy Property" [ref=e34] [cursor=pointer]:
+              - /url: /en/login
+          - listitem [ref=e35]:
+            - img "Arrow Icon" [ref=e36]
+            - link "Sell Property" [ref=e37] [cursor=pointer]:
+              - /url: /en/login
+          - listitem [ref=e38]:
+            - img "Arrow Icon" [ref=e39]
+            - link "Rent Property" [ref=e40] [cursor=pointer]:
+              - /url: /en/login
+          - listitem [ref=e41]:
+            - img "Arrow Icon" [ref=e42]
+            - link "Post Property" [ref=e43] [cursor=pointer]:
+              - /url: /en/postproperty
+          - listitem [ref=e44]:
+            - img "Arrow Icon" [ref=e45]
+            - link "Wanted" [ref=e46] [cursor=pointer]:
+              - /url: /en/wanted
+          - listitem [ref=e47]:
+            - img "Arrow Icon" [ref=e48]
+            - link "My Listings" [ref=e49] [cursor=pointer]:
+              - /url: /en/login
+          - listitem [ref=e50]:
+            - img "Arrow Icon" [ref=e51]
+            - link "Connections" [ref=e52] [cursor=pointer]:
+              - /url: /en/login
+          - listitem [ref=e53]:
+            - img "Arrow Icon" [ref=e54]
+            - link "My Saved Properties" [ref=e55] [cursor=pointer]:
+              - /url: /en/savedproperty
+          - listitem [ref=e56]:
+            - img "Arrow Icon" [ref=e57]
+            - link "My Saved Locations" [ref=e58] [cursor=pointer]:
+              - /url: /en/savedlocations
+      - generic [ref=e59]:
+        - heading "Policies" [level=6] [ref=e60]
+        - list [ref=e61]:
+          - listitem [ref=e62]:
+            - img "Arrow Icon" [ref=e63]
+            - link "Terms & Conditions" [ref=e64] [cursor=pointer]:
+              - /url: /en/terms-and-conditions
+          - listitem [ref=e65]:
+            - img "Arrow Icon" [ref=e66]
+            - link "Privacy Policy" [ref=e67] [cursor=pointer]:
+              - /url: /en/privacy-policy
+          - listitem [ref=e68]:
+            - img "Arrow Icon" [ref=e69]
+            - link "About Us" [ref=e70] [cursor=pointer]:
+              - /url: /en/about-us
+      - generic [ref=e71]:
+        - heading "Top Search" [level=6] [ref=e72]
+        - list [ref=e73]:
+          - listitem [ref=e74]:
+            - img "Arrow Icon" [ref=e75]
+            - link "Properties in Chennai" [ref=e76] [cursor=pointer]:
+              - /url: /en/propertyList?location=chennai
+          - listitem [ref=e77]:
+            - img "Arrow Icon" [ref=e78]
+            - link "Properties in Salem" [ref=e79] [cursor=pointer]:
+              - /url: /en/propertyList?location=salem
+          - listitem [ref=e80]:
+            - img "Arrow Icon" [ref=e81]
+            - link "Properties in Madurai" [ref=e82] [cursor=pointer]:
+              - /url: /en/propertyList?location=madurai
+          - listitem [ref=e83]:
+            - img "Arrow Icon" [ref=e84]
+            - link "Properties in Nellai" [ref=e85] [cursor=pointer]:
+              - /url: /en/propertyList?location=nellai
+      - generic [ref=e86]:
+        - heading "Contact Us" [level=6] [ref=e87]
+        - paragraph [ref=e88]:
+          - img [ref=e89]
+          - generic [ref=e91]:
+            - text: 6/139G1, Salem road
+            - text: Namakkal, Tamil Nadu - 637001
+        - paragraph [ref=e92]:
+          - img [ref=e93]
+          - generic [ref=e95]: +91 7598308389
+        - paragraph [ref=e96]:
+          - img [ref=e97]
+          - generic [ref=e99]: contact@hellobhoomi.com
+```

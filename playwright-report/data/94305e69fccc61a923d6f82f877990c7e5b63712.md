@@ -1,0 +1,158 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - alert [ref=e2]
+  - region "Notifications Alt+T"
+  - generic [ref=e3]:
+    - link "Hello Bhoomi" [ref=e9] [cursor=pointer]:
+      - /url: /en
+      - img "Hello Bhoomi" [ref=e10]
+    - generic [ref=e11]:
+      - button "Search" [ref=e12] [cursor=pointer]
+      - button "Post Property" [ref=e13] [cursor=pointer]
+      - button "Wanted" [ref=e14] [cursor=pointer]
+    - button "Language" [ref=e16] [cursor=pointer]:
+      - img "Language" [ref=e17]
+  - generic [ref=e18]:
+    - generic [ref=e20]:
+      - generic [ref=e21]:
+        - generic [ref=e22]:
+          - button "Buy" [ref=e23] [cursor=pointer]
+          - button "Rent" [ref=e24] [cursor=pointer]
+        - textbox "Search by location (Coimbatore,Cuddalore,Ariyalur)" [ref=e25]: Madurai
+        - button [ref=e26] [cursor=pointer]:
+          - img [ref=e27]
+      - generic [ref=e29]:
+        - heading [level=4]
+        - paragraph [ref=e30]: Join thousands of property seekers and sellers on Hello Bhoomi. Discover your dream home or connect with potential buyers - all for free. No hidden fees, just seamless real estate experiences.
+        - button "Signup For Free!" [ref=e32] [cursor=pointer]
+    - generic [ref=e34]:
+      - iframe [ref=e36]:
+        - generic "YouTube Video Player" [ref=f1e3]:
+          - generic [ref=f1e5]:
+            - link "Photo image of HelloBhoomi" [ref=f1e8] [cursor=pointer]:
+              - /url: https://www.youtube.com/channel/UCgRHouDOPpetTXhCSEwen-g?embeds_referring_euri=https%3A%2F%2Fdev.hellobhoomi.com%2F
+            - link "Hello Bhoomi product demo (English)" [ref=f1e11] [cursor=pointer]:
+              - /url: https://www.youtube.com/watch?v=DVfvoJYwQV0
+            - button "More" [ref=f1e13] [cursor=pointer]:
+              - generic [ref=f1e14]:
+                - img
+          - button "Play" [ref=f1e17] [cursor=pointer]:
+            - img
+      - generic [ref=e37]:
+        - heading "Demo Video" [level=3] [ref=e38]
+        - paragraph [ref=e39]: Explore the smarter way to buy, sell, or rent properties. In this short demo, see how our seamless search, easy posting, and exclusive ‘Wanted’ feature make property transactions simple and free.
+    - generic [ref=e41]:
+      - heading "Who we are" [level=3] [ref=e42]
+      - paragraph [ref=e43]: Hello Bhoomi connects buyers, sellers, and brokers across Tamil Nadu and beyond — with the largest listings, smart search, and our unique ‘Wanted’ feature. Simple, transparent, and free.
+      - generic [ref=e44]:
+        - generic [ref=e46]:
+          - generic [ref=e47]: Tamil Nadu (For Now)
+          - generic [ref=e48]: States Covered
+        - generic [ref=e50]:
+          - generic [ref=e51]: "38"
+          - generic [ref=e52]: Districts Covered
+        - generic [ref=e54]:
+          - generic [ref=e55]: 80000+
+          - generic [ref=e56]: Properties Listed
+        - generic [ref=e58]:
+          - generic [ref=e59]: 10000+
+          - generic [ref=e60]: Requirements Listed
+        - generic [ref=e62]:
+          - generic [ref=e63]: English & Tamil
+          - generic [ref=e64]: Languages Covered
+    - generic [ref=e67]:
+      - img "Real Estate Comparison" [ref=e69]
+      - generic [ref=e70]:
+        - heading "Why Hello Bhoomi ?" [level=3] [ref=e71]
+        - paragraph [ref=e72]: See how Hello Bhoomi stands out among the leading property portals in Tamil Nadu. With the highest number of listings across cities and towns, inclusive support for brokers, and zero posting fees, we make property discovery faster, fairer, and truly accessible.
+    - list [ref=e73]:
+      - listitem [ref=e74]:
+        - link "Phone icon Contact Us" [ref=e75] [cursor=pointer]:
+          - /url: /contact-us
+          - img "Phone icon" [ref=e76]
+          - generic:
+            - paragraph: Contact Us
+      - listitem [ref=e77]:
+        - link "WhatsApp icon WhatsApp +91 7598308389" [ref=e78] [cursor=pointer]:
+          - /url: https://web.whatsapp.com/send?phone=917598308389&text=English%3A%20Hi%2C%20I%20was%20in%20your%20website%20https%3A%2F%2Fhellobhoomi.com%20and%20would%20like%20to%20connect%20to%20know%20more.%0A%0A%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D%20%3A%20%E0%AE%B5%E0%AE%A3%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D%2C%20%E0%AE%A8%E0%AE%BE%E0%AE%A9%E0%AF%8D%20%E0%AE%89%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%8D%20%E0%AE%87%E0%AE%A3%E0%AF%88%E0%AE%AF%E0%AE%A4%E0%AE%B3%E0%AE%AE%E0%AF%8D%20https%3A%2F%2Fhellobhoomi.com-%E0%AE%87%E0%AE%B2%E0%AF%8D%20%E0%AE%87%E0%AE%A3%E0%AF%88%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AF%87%E0%AE%A9%E0%AF%8D.%20%E0%AE%AE%E0%AF%87%E0%AE%B2%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%85%E0%AE%B1%E0%AE%BF%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AF%81%20%E0%AE%95%E0%AF%8A%E0%AE%B3%E0%AF%8D%E0%AE%B3%20%E0%AE%89%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%8D%20%E0%AE%A4%E0%AF%8A%E0%AE%9F%E0%AE%B0%E0%AF%8D%E0%AE%AA%E0%AF%88%20%E0%AE%B5%E0%AE%BF%E0%AE%B0%E0%AF%81%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AE%BF%E0%AE%B1%E0%AF%87%E0%AE%A9%E0%AF%8D.
+          - img "WhatsApp icon" [ref=e79]
+          - generic:
+            - paragraph:
+              - text: WhatsApp
+              - text: +91 7598308389
+  - generic [ref=e80]:
+    - generic [ref=e81]:
+      - heading "Features" [level=3] [ref=e82]
+      - list [ref=e83]:
+        - listitem [ref=e84]:
+          - link "Buy Property" [ref=e85] [cursor=pointer]:
+            - /url: /en/login
+        - listitem [ref=e86]:
+          - link "Sell Property" [ref=e87] [cursor=pointer]:
+            - /url: /en/login
+        - listitem [ref=e88]:
+          - link "Rent Property" [ref=e89] [cursor=pointer]:
+            - /url: /en/login
+        - listitem [ref=e90]:
+          - link "Post Property" [ref=e91] [cursor=pointer]:
+            - /url: /en/postproperty
+        - listitem [ref=e92]:
+          - link "Wanted" [ref=e93] [cursor=pointer]:
+            - /url: /en/login
+        - listitem [ref=e94]:
+          - link "My Listings" [ref=e95] [cursor=pointer]:
+            - /url: /en/login
+        - listitem [ref=e96]:
+          - link "Connections" [ref=e97] [cursor=pointer]:
+            - /url: /en/login
+        - listitem [ref=e98]:
+          - link "My Saved Properties" [ref=e99] [cursor=pointer]:
+            - /url: /en/savedproperty
+        - listitem [ref=e100]:
+          - link "My Saved Locations" [ref=e101] [cursor=pointer]:
+            - /url: /en/savedlocations
+    - generic [ref=e102]:
+      - heading "Policies" [level=3] [ref=e103]
+      - list [ref=e104]:
+        - listitem [ref=e105]:
+          - link "Terms & Conditions" [ref=e106] [cursor=pointer]:
+            - /url: /en/terms-and-conditions
+        - listitem [ref=e107]:
+          - link "Privacy Policy" [ref=e108] [cursor=pointer]:
+            - /url: /en/privacy-policy
+        - listitem [ref=e109]:
+          - link "About Us" [ref=e110] [cursor=pointer]:
+            - /url: /en/about-us
+    - generic [ref=e111]:
+      - heading "Top Search" [level=3] [ref=e112]
+      - list [ref=e113]:
+        - listitem [ref=e114]:
+          - link "Properties in Chennai" [ref=e115] [cursor=pointer]:
+            - /url: /en/propertyList?location=chennai
+        - listitem [ref=e116]:
+          - link "Properties in Salem" [ref=e117] [cursor=pointer]:
+            - /url: /en/propertyList?location=salem
+        - listitem [ref=e118]:
+          - link "Properties in Madurai" [ref=e119] [cursor=pointer]:
+            - /url: /en/propertyList?location=madurai
+        - listitem [ref=e120]:
+          - link "Properties in Nellai" [ref=e121] [cursor=pointer]:
+            - /url: /en/propertyList?location=nellai
+    - generic [ref=e122]:
+      - generic [ref=e123]:
+        - paragraph [ref=e124]: 6/139G1, Salem roadNamakkal, Tamil Nadu - 637001
+        - paragraph [ref=e125]: +91 7598308389
+        - paragraph [ref=e126]: contact@hellobhoomi.com
+      - generic [ref=e127]:
+        - link "Facebook" [ref=e128] [cursor=pointer]:
+          - /url: https://www.facebook.com/people/Hello-Bhoomi/61576272911099/
+          - img "Facebook" [ref=e129]
+        - link "Instagram" [ref=e130] [cursor=pointer]:
+          - /url: https://www.instagram.com/hellobhoomi_realestate/
+          - img "Instagram" [ref=e131]
+        - link "YouTube" [ref=e132] [cursor=pointer]:
+          - /url: https://www.youtube.com/@HelloBhoomi
+          - img "YouTube" [ref=e133]
+```
